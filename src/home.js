@@ -1,4 +1,6 @@
 const content = document.querySelector("#content");
+const homeContainer = document.createElement("div");
+homeContainer.classList.add("homeSection");
 
 function addHeader() {
     const header = document.createElement("h1");
@@ -13,7 +15,7 @@ function addDescription() {
     description.textContent = `We serve handcrafted meals made from the freshest local ingredients.
         Whether you're here for a quick lunch or a cozy dinner, our menu is
         designed to bring comfort and flavor to every bite.`;
-    content.appendChild(description);
+    homeContainer.appendChild(description);
 }
 
 function addSchedule() {
@@ -32,11 +34,13 @@ function addSchedule() {
     weekends.textContent = "Weekends: 9AM - 10PM, Kitchen closes at 9PM";
     schedule.appendChild(weekends);
 
-    content.appendChild(schedule);
+    homeContainer.appendChild(schedule);
 }
 
 function loadHome() {
+    homeContainer.replaceChildren();
     addHeader();
+    content.appendChild(homeContainer);
     addDescription();
     addSchedule();
 }
