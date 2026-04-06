@@ -1,9 +1,14 @@
 body {
     background-color: lightgray;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
 }
 
 header {
     background-color: rebeccapurple;
+    flex-shrink: 0;
 }
 
 header nav {
@@ -23,6 +28,8 @@ header nav button {
     display: flex;
     flex-direction: column;
     align-items: center;
+    flex-grow: 1;
+    overflow-y: auto;
 }
 
 .menuSection {
@@ -32,18 +39,21 @@ header nav button {
     list-style: none;
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 2rem;
+    width: 50%;
 }
 
-.menu.food {
+.menu.item {
     background-color: white;
     border-radius: 25px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    width: 100%;
     padding: 5px;
 }
 
-.menu.food img {
+.menu.item img {
     width: 300px;
 }
