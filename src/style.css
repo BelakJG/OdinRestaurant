@@ -24,6 +24,22 @@ header nav button {
     height: 2rem;
 }
 
+footer {
+    background-color: rebeccapurple;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer p {
+    color: #CBC3E3;
+}
+
+footer a {
+    text-decoration: none;
+    color: #CBC3E3;
+}
+
 #content {
     display: flex;
     flex-direction: column;
