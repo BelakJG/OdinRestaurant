@@ -1,1 +1,3 @@
-console.log("Loaded")
+import "./normalize.css";
+
+console.log("Loaded");
